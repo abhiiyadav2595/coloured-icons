@@ -602,6 +602,14 @@ const icons = [
     "url": "https://ff.garena.com/en"
   },
   {
+    "name": "Minecraft",
+    "category": "games",
+    "classes": [
+      "minecraft-Screenshot 2026-03-09 153424"
+    ],
+    "url": "https://www.minecraft.net"
+  },
+  {
     "name": "Sekiro: Shadows Die Twice",
     "category": "games",
     "classes": [
